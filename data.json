@@ -7,9 +7,9 @@
     "fx": {
       "USD": {
         "pair": "USDGBP",
-        "rate": 0.769355,
+        "rate": 0.7700349999999999,
         "source": "live",
-        "as_of": "2026-12-08T00:02:29.490Z"
+        "as_of": "2026-12-08T06:02:28.307Z"
       }
     }
   },
@@ -41,8 +41,8 @@
     "clear_date_prior_debt": "2026-09-01",
     "note": "Zero Consumer Debt rule (amended 2026-09-27): no balance carried at interest past its 0% window. Live balance tracked in the Plan Inputs tab."
   },
-  "total_portfolio_value_gbp": 297328.12,
-  "total_portfolio_value_inr": 47858.9,
+  "total_portfolio_value_gbp": 297328.65,
+  "total_portfolio_value_inr": 48382.04,
   "holdings": [
     {
       "owner": "Srini",
@@ -94,11 +94,11 @@
       "units": 250,
       "avg_cost": 70.8536,
       "currency": "INR",
-      "current_price": 77.55,
-      "current_value": 19387.5,
+      "current_price": 78.16,
+      "current_value": 19540,
       "cost_basis": 17713.4,
-      "gain_loss": 1674.1,
-      "return_pct": 0.09451037067982422,
+      "gain_loss": 1826.6,
+      "return_pct": 0.1031196721126378,
       "native_currency": null,
       "native_price": null,
       "native_value": null,
@@ -354,11 +354,11 @@
       "units": 10,
       "avg_cost": 1814.8,
       "currency": "INR",
-      "current_price": 2316.05,
-      "current_value": 23160.5,
+      "current_price": 2347.3,
+      "current_value": 23473,
       "cost_basis": 18148,
-      "gain_loss": 5012.5,
-      "return_pct": 0.2762012342957902,
+      "gain_loss": 5325,
+      "return_pct": 0.29342076261847033,
       "native_currency": null,
       "native_price": null,
       "native_value": null,
@@ -374,11 +374,11 @@
       "units": 18,
       "avg_cost": 265.72,
       "currency": "INR",
-      "current_price": 295.05,
-      "current_value": 5310.9,
+      "current_price": 298.28,
+      "current_value": 5369.04,
       "cost_basis": 4782.96,
-      "gain_loss": 527.94,
-      "return_pct": 0.11037934668071644,
+      "gain_loss": 586.08,
+      "return_pct": 0.1225349992473276,
       "native_currency": null,
       "native_price": null,
       "native_value": null,
@@ -394,23 +394,23 @@
       "units": 5.933132,
       "avg_cost": 117.98153150814781,
       "currency": "GBP",
-      "current_price": 100.68548885,
-      "current_value": 597.38,
+      "current_price": 100.77448045,
+      "current_value": 597.91,
       "cost_basis": 700,
-      "gain_loss": -102.62,
-      "return_pct": -0.1465995773834597,
+      "gain_loss": -102.09,
+      "return_pct": -0.14584529322675815,
       "native_currency": "USD",
       "native_price": 130.87,
       "native_value": 776.47,
-      "fx_rate_to_gbp": 0.769355
+      "fx_rate_to_gbp": 0.7700349999999999
     }
   ],
   "owner_totals": {
     "Srini": {
-      "total": 254886.02,
-      "total_inr": 47858.9,
+      "total": 254886.55,
+      "total_inr": 48382.04,
       "pension": 248464.38,
-      "isa": 6245.530000000001,
+      "isa": 6246.06,
       "cash": 176.11
     },
     "Deepa": {
@@ -1224,8 +1224,8 @@
     },
     {
       "date": "2026-12-08",
-      "total_value": 297328.12,
-      "srini_value": 254886.02,
+      "total_value": 297328.65,
+      "srini_value": 254886.55,
       "deepa_value": 42442.100000000006,
       "net_injections": 0,
       "net_exit": 0,
