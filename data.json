@@ -1,6 +1,6 @@
 {
   "meta": {
-    "baseline_date": "2026-12-19",
+    "baseline_date": "2026-12-20",
     "note": "Live-published from Google Sheets via Apps Script. India (INR) holdings are tallied separately, not converted to GBP. USD holdings (e.g. NVDA) are converted to GBP at an approximate GOOGLEFINANCE rate — see meta.fx.",
     "target_retirement": "2037-09-01",
     "currency_primary": "GBP",
@@ -9,7 +9,7 @@
         "pair": "USDGBP",
         "rate": 0.7830239999999999,
         "source": "live",
-        "as_of": "2026-12-19T18:02:34.383Z"
+        "as_of": "2026-12-20T00:02:28.008Z"
       }
     }
   },
@@ -1334,6 +1334,16 @@
     },
     {
       "date": "2026-12-19",
+      "total_value": 297681.34,
+      "srini_value": 255046.37999999998,
+      "deepa_value": 42634.96,
+      "net_injections": 0,
+      "net_exit": 0,
+      "net_injections_inr": 0,
+      "net_exit_inr": 0
+    },
+    {
+      "date": "2026-12-20",
       "total_value": 297681.34,
       "srini_value": 255046.37999999998,
       "deepa_value": 42634.96,
