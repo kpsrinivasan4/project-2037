@@ -9,7 +9,7 @@
         "pair": "USDGBP",
         "rate": 0.78545,
         "source": "live",
-        "as_of": "2026-12-30T00:02:28.602Z"
+        "as_of": "2026-12-30T06:02:27.796Z"
       }
     }
   },
@@ -42,7 +42,7 @@
     "note": "Zero Consumer Debt rule (amended 2026-09-27): no balance carried at interest past its 0% window. Live balance tracked in the Plan Inputs tab."
   },
   "total_portfolio_value_gbp": 297936.82,
-  "total_portfolio_value_inr": 49792.12,
+  "total_portfolio_value_inr": 49536,
   "holdings": [
     {
       "owner": "Srini",
@@ -94,11 +94,11 @@
       "units": 250,
       "avg_cost": 70.8536,
       "currency": "INR",
-      "current_price": 75.58,
-      "current_value": 18895,
+      "current_price": 75.47,
+      "current_value": 18867.5,
       "cost_basis": 17713.4,
-      "gain_loss": 1181.6,
-      "return_pct": 0.06670656113450825,
+      "gain_loss": 1154.1,
+      "return_pct": 0.06515406415482056,
       "native_currency": null,
       "native_price": null,
       "native_value": null,
@@ -354,11 +354,11 @@
       "units": 10,
       "avg_cost": 1814.8,
       "currency": "INR",
-      "current_price": 2572.05,
-      "current_value": 25720.5,
+      "current_price": 2548,
+      "current_value": 25480,
       "cost_basis": 18148,
-      "gain_loss": 7572.5,
-      "return_pct": 0.4172636103151863,
+      "gain_loss": 7332,
+      "return_pct": 0.4040114613180516,
       "native_currency": null,
       "native_price": null,
       "native_value": null,
@@ -374,11 +374,11 @@
       "units": 18,
       "avg_cost": 265.72,
       "currency": "INR",
-      "current_price": 287.59,
-      "current_value": 5176.62,
+      "current_price": 288.25,
+      "current_value": 5188.5,
       "cost_basis": 4782.96,
-      "gain_loss": 393.66,
-      "return_pct": 0.08230468161974988,
+      "gain_loss": 405.54,
+      "return_pct": 0.0847884991720606,
       "native_currency": null,
       "native_price": null,
       "native_value": null,
@@ -408,7 +408,7 @@
   "owner_totals": {
     "Srini": {
       "total": 255121.79,
-      "total_inr": 49792.12,
+      "total_inr": 49536,
       "pension": 248464.38,
       "isa": 6481.300000000001,
       "cash": 176.11
