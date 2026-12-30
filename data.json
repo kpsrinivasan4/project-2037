@@ -1,15 +1,15 @@
 {
   "meta": {
-    "baseline_date": "2026-12-29",
+    "baseline_date": "2026-12-30",
     "note": "Live-published from Google Sheets via Apps Script. India (INR) holdings are tallied separately, not converted to GBP. USD holdings (e.g. NVDA) are converted to GBP at an approximate GOOGLEFINANCE rate — see meta.fx.",
     "target_retirement": "2037-09-01",
     "currency_primary": "GBP",
     "fx": {
       "USD": {
         "pair": "USDGBP",
-        "rate": 0.78526,
+        "rate": 0.78545,
         "source": "live",
-        "as_of": "2026-12-29T18:02:28.351Z"
+        "as_of": "2026-12-30T00:02:28.602Z"
       }
     }
   },
@@ -41,7 +41,7 @@
     "clear_date_prior_debt": "2026-09-01",
     "note": "Zero Consumer Debt rule (amended 2026-09-27): no balance carried at interest past its 0% window. Live balance tracked in the Plan Inputs tab."
   },
-  "total_portfolio_value_gbp": 297936.89,
+  "total_portfolio_value_gbp": 297936.82,
   "total_portfolio_value_inr": 49792.12,
   "holdings": [
     {
@@ -394,23 +394,23 @@
       "units": 5.933132,
       "avg_cost": 117.98153150814781,
       "currency": "GBP",
-      "current_price": 110.06204159999999,
-      "current_value": 653.01,
+      "current_price": 110.0493995,
+      "current_value": 652.94,
       "cost_basis": 700,
-      "gain_loss": -46.99,
-      "return_pct": -0.06712482713958415,
+      "gain_loss": -47.06,
+      "return_pct": -0.06723198035109428,
       "native_currency": "USD",
-      "native_price": 140.16,
-      "native_value": 831.59,
-      "fx_rate_to_gbp": 0.78526
+      "native_price": 140.11,
+      "native_value": 831.29,
+      "fx_rate_to_gbp": 0.78545
     }
   ],
   "owner_totals": {
     "Srini": {
-      "total": 255121.86000000002,
+      "total": 255121.79,
       "total_inr": 49792.12,
       "pension": 248464.38,
-      "isa": 6481.370000000001,
+      "isa": 6481.300000000001,
       "cash": 176.11
     },
     "Deepa": {
@@ -1436,6 +1436,16 @@
       "date": "2026-12-29",
       "total_value": 297936.89,
       "srini_value": 255121.86000000002,
+      "deepa_value": 42815.03,
+      "net_injections": 0,
+      "net_exit": 0,
+      "net_injections_inr": 0,
+      "net_exit_inr": 0
+    },
+    {
+      "date": "2026-12-30",
+      "total_value": 297936.82,
+      "srini_value": 255121.79,
       "deepa_value": 42815.03,
       "net_injections": 0,
       "net_exit": 0,
